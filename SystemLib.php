@@ -161,12 +161,12 @@ function RealWorld(&$Data,$fld,$AU=0) {
 }
 
 function RealHeat(&$N,&$P) {
-  $heat = ($N['Luminosity']+($N['Type2']?$N['Luminosity2']:0))/(($P['OrbitalRadius']*1000)^2);
+  $heat = ($N['Luminosity']+($N['Type2']?($N['Luminosity2']??0):0))/(($P['OrbitalRadius']*1000.0)^2);
   return sprintf("%0.2f Earth", $heat*(1.496e11^2)/3.83e26);
 }
 
 function RealHeatValue(&$N,&$P) {
-  $heat = ($N['Luminosity']+($N['Type2']?$N['Luminosity2']:0))/(($P['OrbitalRadius']*1000)^2);
+  $heat = ($N['Luminosity']+($N['Type2']?($N['Luminosity2']??0.0):0.0))/(($P['OrbitalRadius']*1000.0)^2);
   return $heat*(1.496e11^2)/3.83e26;
 }
 

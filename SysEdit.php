@@ -79,7 +79,7 @@ echo "No tds<p>";
       case 'secti':
         if ($state ==2) {
 
-//echo "saving "; var_dump($things);
+// echo "<p>saving "; var_dump($things);
 
           if ($things['Title'] == 'Star Data') {
             $N['Type'] = (isset($things['Type'])?$things['Type']:'Unknown Star');

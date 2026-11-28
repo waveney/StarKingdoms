@@ -33,7 +33,7 @@ function Gen_Put($Table, &$now, $idx='id',$Mon=0) {
 
     if ($Cur) return Update_db($Table,$Cur,$now);
   }
-  if ($Mon) { debug_print_backtrace(); var_dump("ERROR New enrty that should be an update", $Table, $now); exit; }
+  if ($Mon) { debug_print_backtrace(); var_dump("ERROR New entry that should be an update", $Table, $now); exit; }
   return $now[$idx] = Insert_db ($Table, $now );
 }
 
