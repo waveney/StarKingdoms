@@ -10,6 +10,6 @@ CREATE TABLE `LinkLevel` (
   `MakeCost` int NOT NULL,
   `NotBy` int NOT NULL,
   `Width` int NOT NULL,
-  `Style` text COLLATE utf8mb4_general_ci NOT NULL,
+  `Style` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

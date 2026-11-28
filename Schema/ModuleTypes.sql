@@ -17,5 +17,7 @@ CREATE TABLE `ModuleTypes` (
   `ToHitMod` int NOT NULL,
   `ExtraCost` int NOT NULL,
   `MaxPerThing` int NOT NULL,
+  `Category` int NOT NULL,
+  `Automated` int NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
