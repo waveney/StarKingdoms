@@ -9,8 +9,8 @@ CREATE TABLE `Games` (
   `GM2` int NOT NULL,
   `GM3` int NOT NULL,
   `Status` int NOT NULL,
-  `CodePrefix` mediumtext COLLATE utf8mb4_general_ci NOT NULL,
-  `AccessKey` mediumtext COLLATE utf8mb4_general_ci NOT NULL,
-  `Image` text COLLATE utf8mb4_general_ci NOT NULL,
+  `CodePrefix` mediumtext CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `AccessKey` mediumtext CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `Image` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

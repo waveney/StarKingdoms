@@ -44,7 +44,7 @@ if (isset($_REQUEST['Action'])) {
 
     case 'Create':
       $_POST['GameId'] = $GAMEID;
-      $_Post['Number'] = 1;
+      $_POST['Number'] = 1;
       $Oid = insert_db_post('Offices',$B);
       break;
 

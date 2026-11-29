@@ -416,7 +416,9 @@ function LogEverything($Msg='') {
   if (empty($GAMEID)) {
     $fp = fopen('cache/requestX.log', 'a');
   } else{
-    $fp = fopen('cache/' . ($GAMEID??'0') . '/request.log', 'a');
+  	$dir = 'cache/' . ($GAMEID??'0');
+  	if (!file_exists($dir)) mkdir($dir);
+    $fp = fopen($dir . '/request.log', 'a');
   }
   fwrite($fp, $req_dump);
   fclose($fp);
